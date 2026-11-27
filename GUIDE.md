@@ -14,7 +14,7 @@
 
 ![The SnapShack window: folder tree, toolbar and the thumbnail grid](docs/main-window.png)
 
-- **Folder tree** on the left: your favorites, your Windows Pictures folder (marked "(Windows)") and every drive. Click a folder to show its photos. A folder on a drive that's slow to answer, such as a sleeping USB disk, shows *Loading…* for a moment instead of freezing the window. Don't want the Pictures folder there? Right-click it → **Hide Pictures folder**, or switch off **View ▾ → Show Pictures folder**.
+- **Folder tree** on the left: your favorites, your Windows Pictures folder (marked "(Windows)"), your Desktop and every drive. Click a folder to show its photos. A folder on a drive that's slow to answer, such as a sleeping USB disk, shows *Loading…* for a moment instead of freezing the window. Don't want the Pictures folder there? Right-click it → **Hide Pictures folder**, or switch off **View ▾ → Show Pictures folder**. The Desktop works the same way.
 - **Toolbar** at the top:
   - **Open folder…** (Ctrl+O) picks any folder.
   - **Open in ▾** sends the selected photos to an editor.
@@ -24,6 +24,8 @@
     - **Include subfolders** shows the photos in every folder below this one too, as one list.
     - **Folder tiles** shows this folder's subfolders as tiles before the photos.
     - **Show Pictures folder** shows your Windows Pictures folder at the top of the folder tree.
+    - **Show Desktop folder** shows your Desktop next to it.
+    - **Show hidden folders** lists folders marked hidden too (Windows' own system folders stay out).
     - **Types** chooses which kinds of files to show (see [Showing only some types](#showing-only-some-types)).
     - **Rating** and **Label** show only some photos, say ★★★ or more, or only Red (see [Ratings and labels](#ratings-and-labels)).
     - **Map** (**M**) shows the photos on a map (see [Map](#map)).
@@ -48,7 +50,7 @@ Your mouse's **back** and **forward** buttons (or **Alt+←** and **Alt+→**) g
 
 Badges on a thumbnail tell you what it is:
 
-- **RAW**, **PSD**, **HEIC**, **GIF**, **ICO**: the file type.
+- **RAW**, **PSD**, **HEIC**, **WEBP**, **GIF**, **ICO**: the file type.
 - **ON1**: the photo has an ON1 edit file (`.on1`) next to it, so you've edited it in ON1 Photo RAW.
 
 Some tiles say why there's no picture:
@@ -76,7 +78,7 @@ While you [search](#searching), the folder tiles show only the folders whose nam
 
 ### Showing only some types
 
-**View ▾ → Types** has a tick for each kind of file: RAW, JPEG, PNG, TIFF, HEIC, PSD / PSB, GIF, Icons and Videos. Untick the ones you don't want to see. **Hide JPEGs that have a RAW** keeps the RAW and hides the JPEG when your camera saved both (IMG_0001.NEF next to IMG_0001.JPG). **Show all types** turns the filter off.
+**View ▾ → Types** has a tick for each kind of file: RAW, JPEG, PNG, TIFF, HEIC, PSD / PSB, WebP, GIF, Icons and Videos. Untick the ones you don't want to see. **Hide JPEGs that have a RAW** keeps the RAW and hides the JPEG when your camera saved both (IMG_0001.NEF next to IMG_0001.JPG). **Show all types** turns the filter off.
 
 While a filter is on, the **View** button turns blue, the menu says **Types (filtered)** and the status bar says how many photos it's hiding. SnapShack remembers it for next time.
 
@@ -257,7 +259,7 @@ These use Windows' own file copying, so you get Explorer's progress window for b
 **Ctrl+R** turns the selected photos (or the one in the viewer) a quarter turn clockwise, **Ctrl+L** the other way. The right-click menu has **Rotate right** and **Rotate left**, and the viewer has ↺ ↻ buttons.
 
 - **JPEG and TIFF**: SnapShack changes the photo's orientation tag, the same small note a camera writes when you shoot upright. The picture itself isn't re-saved, so there's no loss of quality, and ON1, Photoshop and other programs see the rotation too.
-- **RAW, PSD, PNG and HEIC**: these files aren't changed. SnapShack remembers the rotation and uses it in the grid, the viewer and exports, but other programs won't see it.
+- **RAW, PSD, PNG, HEIC and WebP**: these files aren't changed. SnapShack remembers the rotation and uses it in the grid, the viewer and exports, but other programs won't see it.
 
 ## Exporting copies
 

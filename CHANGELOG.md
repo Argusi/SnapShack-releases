@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.9.1] - 2026-11-27
+
+- Opens WebP pictures (.webp), with a WEBP badge and a WebP tick in View ▾ → Types.
+- Your Desktop now sits next to the Pictures folder at the top of the folder tree. View ▾ → Show Desktop folder turns it off.
+- New View ▾ → Show hidden folders lists folders marked hidden too.
+- If the thumbnail cache gets damaged, SnapShack says so plainly and starts a fresh one the next time it opens, instead of showing a database error.
+
 ## [0.9.0] - 2026-11-17
 
 - Printing. **Print…** in the toolbar (or right-click, or Ctrl+P) opens a page layout for the selected photos, or the one in the viewer:
