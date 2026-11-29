@@ -239,6 +239,12 @@ Select photos in the grid (or look at one in the viewer), right-click, and choos
 - **Move to** and **Copy to**: pick **Choose folder…**, or one of the last few folders you used.
 - **Delete** (**Del**): moves the photos to the Recycle Bin, after asking. If the drive has no Recycle Bin (some network drives), Windows warns you that the files will be deleted for good.
 
+### Undo
+
+**Ctrl+Z** takes back the last thing you did to your photos: a delete (they come back out of the Recycle Bin), a move or drag, a copy (the copies go to the Recycle Bin), a rename, a rotation, or a rating or label. Press it again to go further back. The top of the right-click menu shows what it will undo, and the status bar says what it did. It works in the grid and the viewer, even after you've opened another folder.
+
+Undo lasts until you close SnapShack. It leaves alone anything that has changed since: a photo moved somewhere else again, or a place now taken by another file. A file that replaced another one in a move or copy (after Windows asked) can't be undone, and neither can a delete on a drive with no Recycle Bin.
+
 ### Drag and drop
 
 Drag photos from the grid onto a folder in the tree on the left, or onto a folder tile. It works like Explorer:
@@ -249,9 +255,16 @@ Drag photos from the grid onto a folder in the tree on the left, or onto a folde
 - Hold the photos over a closed folder in the tree for a moment and it opens, so you can go deeper. Drag near the top or bottom of the tree to scroll it.
 - To drag several photos, select them first, then drag any one of them.
 
-You can also drag photos **out** of SnapShack, into an Explorer window, onto the desktop or into an editor, and drag files **in** from Explorer: onto a tree folder, a folder tile, or the grid itself (the folder that's open).
+**Folders** move the same way, with everything in them:
 
-These use Windows' own file copying, so you get Explorer's progress window for big copies and its "replace or skip" question when a file is already there. Explorer's **Undo** (Ctrl+Z in an Explorer window) works on them too.
+- Drag a **folder tile** in the grid onto another tile, or onto a folder in the tree. Photos and tiles can be selected and dragged together.
+- Drag a **folder in the tree** onto another tree folder, onto a folder tile, or onto the grid (into the folder that's open).
+- Drives, Pictures, Desktop and the Favorites entries themselves can't be dragged (their subfolders can).
+- If you move the folder that's open (or one it's inside), SnapShack follows it to its new place, and a favorite follows it too.
+
+You can also drag photos and folders **out** of SnapShack, into an Explorer window, onto the desktop or into an editor, and drag files **in** from Explorer: onto a tree folder, a folder tile, or the grid itself (the folder that's open).
+
+These use Windows' own file copying, so you get Explorer's progress window for big copies and its "replace or skip" question when a file is already there. **Ctrl+Z** in SnapShack takes a move or copy back (see Undo above).
 
 **Edit files go with their photo.** ON1's `.on1` file and an `.xmp` file with the same name are moved, copied, renamed and deleted along with the photo. When two photos share a name (IMG_0001.NEF and IMG_0001.JPG) and you only move one, the edit files stay with the one left behind.
 
@@ -335,6 +348,7 @@ SnapShack shows photos in your monitor's color profile, the one set in Windows' 
 | I | Photo info beside the grid |
 | F2 | Rename |
 | Del | Delete (to the Recycle Bin) |
+| Ctrl+Z | Undo the last delete, move, copy, rename, rotation or rating |
 | Ctrl+O | Open folder… |
 | Ctrl+F | Search (Esc clears it) |
 | Ctrl + mouse wheel | Thumbnail size |
@@ -361,6 +375,7 @@ SnapShack shows photos in your monitor's color profile, the one set in Windows' 
 | Ctrl+E | Open in the first editor |
 | Ctrl+C | Copy image (a video: the frame on screen) |
 | F2 / Del | Rename / delete |
+| Ctrl+Z | Undo |
 | Esc | Back to the grid |
 
 | On a video in the viewer | |

@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [0.10.0] - 2026-11-29
+
+- **Undo (Ctrl+Z)** in the grid and the viewer: takes back the last delete (out of the Recycle Bin), move, drag, copy, rename, rotation, rating or label, and further back each time you press it. The top of the right-click menu shows what it will undo.
+- **Drag folders** to move or copy them: folder tiles in the grid onto other tiles or the tree, and folders in the tree onto other folders, tiles or the grid. If the open folder moves, SnapShack follows it. The tree now updates when folders move in or out.
+
 ## [0.9.2] - 2026-11-29
 
 - The viewer's top bar now has **Open in ▾**, **Export…** and **Print…** buttons for the photo you're looking at, like the grid's toolbar. Export and Print hide while a video is showing.
