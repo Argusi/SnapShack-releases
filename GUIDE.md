@@ -130,6 +130,7 @@ Double-click a photo, or select it and press **Enter**.
 - **100%:** **Z**, a double-click or the zoom button switches between fitting the window and 100% (one photo pixel per screen pixel). **Ctrl+0** fits it again. (The plain number keys rate photos.)
 - **Fullscreen:** **F**. The top bar and the arrows hide; move the mouse to the top or the sides to get them back.
 - **Info:** **I** or the **ⓘ** button opens a panel beside the photo: when it was taken, its size, the camera and lens, shutter speed, aperture, ISO and the rest, plus GPS position, artist and copyright when the camera saved them. It stays open as you flip until you close it. It's the same switch as the grid's ⓘ: on in one is on in both.
+- **Open in, Export, Print:** the buttons next to **← Grid** work as in the grid's toolbar, for the photo you're looking at (Export and Print hide for a video). Right-click has these and the rest of the grid's menu.
 - **Back to the grid:** **Esc**, **← Grid** or your mouse's back button. The photo you were looking at is selected.
 
 When you zoom in past the picture the viewer loaded, it loads the full resolution in the background. "Loading full resolution…" shows in the top bar, and the picture sharpens in place when it's ready.

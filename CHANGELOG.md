@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.9.2] - 2026-11-29
+
+- The viewer's top bar now has **Open in ▾**, **Export…** and **Print…** buttons for the photo you're looking at, like the grid's toolbar. Export and Print hide while a video is showing.
+
 ## [0.9.1] - 2026-11-27
 
 - Opens WebP pictures (.webp), with a WEBP badge and a WebP tick in View ▾ → Types.
