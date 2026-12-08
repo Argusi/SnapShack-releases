@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.10.3] - 2026-12-07
+
+- Fixed: while files or folders are being moved, copied, deleted or undone, the status line now keeps saying so until the work is done, instead of switching back to the thumbnail progress part way through.
+
 ## [0.10.2] - 2026-12-07
 
 - Compare's right-click menu now matches the grid's (Open in, Show in Explorer, Copy image, Rating and Label), with the Ctrl+E shortcut shown for your first editor.
