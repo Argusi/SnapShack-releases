@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.10.2] - 2026-12-07
+
+- Compare's right-click menu now matches the grid's (Open in, Show in Explorer, Copy image, Rating and Label), with the Ctrl+E shortcut shown for your first editor.
+- SnapShack's About box, license and installer now name the publisher as Argusi. The code signature itself is unchanged.
+- Behind the scenes: tidier code for switching between the grid, viewer, Compare and map. Nothing else should look different.
+
 ## [0.10.1] - 2026-12-07
 
 - Fixed: in the viewer opened from the map (or on a photo the Types filter hides in the grid), deleting, renaming or rotating a photo switched the viewer to all the folder's photos. It now stays with the photos you opened, and deleting the last of them takes you back to the map or the grid.
