@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [0.10.1] - 2026-12-07
+
+- Fixed: in the viewer opened from the map (or on a photo the Types filter hides in the grid), deleting, renaming or rotating a photo switched the viewer to all the folder's photos. It now stays with the photos you opened, and deleting the last of them takes you back to the map or the grid.
+- Messages about a whole drive (moving or copying to it, adding it to Favorites) now name it, like "D:\", instead of leaving the name blank.
+
 ## [0.10.0] - 2026-11-29
 
 - **Undo (Ctrl+Z)** in the grid and the viewer: takes back the last delete (out of the Recycle Bin), move, drag, copy, rename, rotation, rating or label, and further back each time you press it. The top of the right-click menu shows what it will undo.
