@@ -137,7 +137,7 @@ When you zoom in past the picture the viewer loaded, it loads the full resolutio
 
 ## Videos
 
-Videos sit in the grid with your photos: MP4, MOV, AVI, MTS/M2TS (camcorders), MPG, 3GP, WMV, M4V and MKV, from old camera clips to phone HEVC. Each tile shows a frame from early in the clip and its length (**▶ 0:34**). They sort by the date they were filmed when the file says so (phones, Nikon, iPhone and many cameras do), and **View ▾ → Types → Videos** hides them or shows only them.
+Videos sit in the grid with your photos: MP4, MOV, AVI, MTS/M2TS (camcorders), MPG, 3GP, WMV, M4V, MKV, WebM, 3G2 and FLV, plus older camcorders' MOD, TOD, DV, VOB and HDV (M2T, TS) files, from old camera clips to phone HEVC. Each tile shows a frame from early in the clip and its length (**▶ 0:34**). They sort by the date they were filmed when the file says so (phones, Nikon, iPhone and many cameras do), and **View ▾ → Types → Videos** hides them or shows only them.
 
 ![A video paused in the viewer, with the play button, seek bar, speed and volume](docs/video.png)
 

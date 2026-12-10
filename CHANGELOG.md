@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.11.1] - 2026-12-09
+
+- Plays more kinds of video: older camcorders' MOD and TOD files, DV tape captures (DV), DVD camcorder discs (VOB), HDV tape (M2T, TS), and WebM, 3G2 and FLV.
+
 ## [0.11.0] - 2026-12-09
 
 - Opens RAW files from other cameras: Canon (CR3, CR2, CRW), Sony (ARW, SR2, SRF), Olympus/OM System (ORF), Panasonic (RW2), Pentax (PEF), Samsung (SRW), Leica (RWL), Hasselblad (3FR), Phase One (IIQ), Minolta (MRW), Kodak (DCR, KDC) and Epson (ERF). Most show the camera's own preview, so they browse as fast as NEFs.
