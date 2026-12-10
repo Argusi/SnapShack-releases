@@ -1,6 +1,6 @@
 # SnapShack
 
-A fast photo browser for Windows. Point it at a folder and flip through years of photos — JPG, PNG, TIFF, HEIC, WebP, Nikon and Fujifilm RAW, DNG and Photoshop files, and your videos too — without waiting, then send the one you want to your editor.
+A fast photo browser for Windows. Point it at a folder and flip through years of photos — JPG, PNG, TIFF, HEIC, WebP, RAW files from Nikon, Fujifilm, Canon, Sony and most other cameras, DNG and Photoshop files, and your videos too — without waiting, then send the one you want to your editor.
 
 ![SnapShack showing a folder of photos as thumbnails, with stars, color labels and video, GIF and ON1 badges, and the folder tree on the left](docs/main-window.png)
 
@@ -38,8 +38,8 @@ The [guide](GUIDE.md) covers everything, and **? → How to use SnapShack** (F1)
 
 | | |
 |---|---|
-| Photos | JPG, PNG, TIFF, HEIC/HEIF, WebP, GIF (animated GIFs play), ICO icons |
-| RAW | Nikon NEF/NRW, Fujifilm RAF (X-Trans too), DNG (including phone RAW) |
+| Photos | JPG, PNG, TIFF, HEIC/HEIF, WebP, AVIF, BMP, GIF (animated GIFs play), ICO icons |
+| RAW | Nikon NEF/NRW, Fujifilm RAF (X-Trans too), DNG (including phone RAW), Canon CR3/CR2/CRW, Sony ARW/SR2/SRF, Olympus ORF, Panasonic RW2, Pentax PEF, Samsung SRW, Leica RWL, Hasselblad 3FR, Phase One IIQ, Minolta MRW, Kodak DCR/KDC, Epson ERF |
 | Photoshop | PSD, PSB (needs "Maximize Compatibility", see the guide) |
 | Video | MP4, MOV, AVI, MTS/M2TS, MPG, 3GP, WMV, M4V, MKV (H.264, HEVC, MPEG-4, Motion JPEG, MPEG-2 and more) |
 

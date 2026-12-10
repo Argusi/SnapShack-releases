@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.11.0] - 2026-12-09
+
+- Opens RAW files from other cameras: Canon (CR3, CR2, CRW), Sony (ARW, SR2, SRF), Olympus/OM System (ORF), Panasonic (RW2), Pentax (PEF), Samsung (SRW), Leica (RWL), Hasselblad (3FR), Phase One (IIQ), Minolta (MRW), Kodak (DCR, KDC) and Epson (ERF). Most show the camera's own preview, so they browse as fast as NEFs.
+- Opens BMP pictures and AVIF pictures (with an AVIF badge). Both have a tick in View ▾ → Types.
+- In the viewer, the mouse wheel now goes to the next or previous photo, and **Ctrl + wheel** zooms, as in most photo apps. A video's speed moved to **Shift + wheel**. Compare still zooms with the plain wheel.
+
 ## [0.10.3] - 2026-12-07
 
 - Fixed: while files or folders are being moved, copied, deleted or undone, the status line now keeps saying so until the work is done, instead of switching back to the thumbnail progress part way through.

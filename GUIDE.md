@@ -50,7 +50,7 @@ Your mouse's **back** and **forward** buttons (or **Alt+←** and **Alt+→**) g
 
 Badges on a thumbnail tell you what it is:
 
-- **RAW**, **PSD**, **HEIC**, **WEBP**, **GIF**, **ICO**: the file type.
+- **RAW**, **PSD**, **HEIC**, **WEBP**, **AVIF**, **GIF**, **ICO**: the file type.
 - **ON1**: the photo has an ON1 edit file (`.on1`) next to it, so you've edited it in ON1 Photo RAW.
 
 Some tiles say why there's no picture:
@@ -78,7 +78,7 @@ While you [search](#searching), the folder tiles show only the folders whose nam
 
 ### Showing only some types
 
-**View ▾ → Types** has a tick for each kind of file: RAW, JPEG, PNG, TIFF, HEIC, PSD / PSB, WebP, GIF, Icons and Videos. Untick the ones you don't want to see. **Hide JPEGs that have a RAW** keeps the RAW and hides the JPEG when your camera saved both (IMG_0001.NEF next to IMG_0001.JPG). **Show all types** turns the filter off.
+**View ▾ → Types** has a tick for each kind of file: RAW, JPEG, PNG, TIFF, HEIC, PSD / PSB, WebP, AVIF, BMP, GIF, Icons and Videos. Untick the ones you don't want to see. **Hide JPEGs that have a RAW** keeps the RAW and hides the JPEG when your camera saved both (IMG_0001.NEF next to IMG_0001.JPG). **Show all types** turns the filter off.
 
 While a filter is on, the **View** button turns blue, the menu says **Types (filtered)** and the status bar says how many photos it's hiding. SnapShack remembers it for next time.
 
@@ -124,9 +124,9 @@ Double-click a photo, or select it and press **Enter**.
 
 ![The viewer with the info panel open: date taken, size, camera, lens, rating, label and keywords](docs/viewer.png)
 
-- **Flip:** ← and → (also Space and Backspace, Page Up and Page Down, Home and End, or the ‹ › buttons). The photos either side are already loaded, so flipping is instant.
+- **Flip:** the mouse wheel (down for the next photo), ← and → (also Space and Backspace, Page Up and Page Down, Home and End, or the ‹ › buttons). The photos either side are already loaded, so flipping is instant.
 - **Animated GIFs** play by themselves and loop. **Space** (or **K**) pauses and plays one; ← → still flip.
-- **Zoom:** the mouse wheel zooms in and out around the pointer. Drag to look around.
+- **Zoom:** **Ctrl + mouse wheel** zooms in and out around the pointer. Drag to look around.
 - **100%:** **Z**, a double-click or the zoom button switches between fitting the window and 100% (one photo pixel per screen pixel). **Ctrl+0** fits it again. (The plain number keys rate photos.)
 - **Fullscreen:** **F**. The top bar and the arrows hide; move the mouse to the top or the sides to get them back.
 - **Info:** **I** or the **ⓘ** button opens a panel beside the photo: when it was taken, its size, the camera and lens, shutter speed, aperture, ISO and the rest, plus GPS position, artist and copyright when the camera saved them. It stays open as you flip until you close it. It's the same switch as the grid's ⓘ: on in one is on in both.
@@ -146,9 +146,9 @@ Open a video like a photo. It shows a still frame with a big **▶**; nothing pl
 - **Play / pause:** **Space** (or **K**), a click on the video, the **▶** button or the play button in the bar at the bottom. At the end, **↻** plays it again.
 - **The bar:** the time, a slider to jump or scrub, the length, the speed, mute and volume. While a video plays it fades after a couple of seconds; move the mouse to bring it back.
 - **Jump:** **Shift+←** / **Shift+→** go 5 seconds back or ahead. **,** and **.** step one frame back or ahead (and pause).
-- **Speed:** hold the mouse button down on a playing video for 2×, until you let go. **Ctrl + mouse wheel** (or **Shift+<** / **Shift+>**) steps from 0.25× up to 4×, and a click on the speed button goes back to 1×. Each clip starts at normal speed; the sound keeps its pitch.
+- **Speed:** hold the mouse button down on a playing video for 2×, until you let go. **Shift + mouse wheel** (or **Shift+<** / **Shift+>**) steps from 0.25× up to 4×, and a click on the speed button goes back to 1×. Each clip starts at normal speed; the sound keeps its pitch.
 - **Sound:** **M** mutes, **↑** / **↓** change the volume. Volume and mute are remembered.
-- **Zoom** works as for photos: the wheel zooms, drag pans, **Z** or a double-click for 100%, even while the video plays.
+- **Zoom** works as for photos: Ctrl + wheel zooms, drag pans, **Z** or a double-click for 100%, even while the video plays.
 - **← / →** still go to the previous or next photo or video. Leaving a video stops it.
 - **Info (I)** shows its length, codec and frame rate as well as the date.
 
@@ -362,7 +362,8 @@ SnapShack shows photos in your monitor's color profile, the one set in Windows' 
 |---|---|
 | → ← (Space, Backspace, Page Up/Down) | Next / previous photo |
 | Home / End | First / last photo |
-| Mouse wheel | Zoom around the pointer |
+| Mouse wheel | Next / previous photo |
+| Ctrl + mouse wheel | Zoom around the pointer |
 | Z, Ctrl+1 or double-click | Fit ↔ 100% |
 | Ctrl+0 | Fit |
 | 1 – 5 / 0 | Stars / no rating |
