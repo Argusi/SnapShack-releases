@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.12.0] - 2026-12-11
+
+- Shows 3D models: 3MF files from Bambu Studio and other slicers show the plate picture saved inside them, and STL, OBJ, PLY and glTF/GLB models are drawn in grey or their own colours. They get a 3D badge and a tick in View ▾ → Types, and open in the viewer, Export and Print like a photo. A project with several plates flips through its plates like photos (→, the wheel, ‹ ›) before going on to the next file, with a strip of plate pictures to click. Export, Print and Copy image use the plate on screen. Zooming in past 100% draws the model sharp from its mesh. Drawn 3MF projects use their filament colors, painted areas included, and show one plate at a time.
+- ⚙ Settings → Viewer background: black, neutral gray (50%, like a photo backdrop) or white behind photos in the viewer (also from a new ⚙ button in the viewer). ⚙ Settings → Grid background sets the grid's on its own.
+- ⚙ Settings is tidier: sections on cards, Appearance first (viewer and grid backgrounds, monitor color), editors as a numbered list, shorter notes, the file-types table folded away, a Check now button for updates, and the window remembers its size.
+- Clearer right-click menus: grouped by what you're doing, with View and Slideshow at the top and the number of selected photos said once. Folder tiles and empty space in the grid now have menus too (open, Show in Explorer, Favorites, copy path, refresh, select all, sort), and the tree's menu can copy a folder's path.
+
 ## [0.11.1] - 2026-12-09
 
 - Plays more kinds of video: older camcorders' MOD and TOD files, DV tape captures (DV), DVD camcorder discs (VOB), HDV tape (M2T, TS), and WebM, 3G2 and FLV.

@@ -36,7 +36,7 @@
   - **Search** (Ctrl+F) finds photos by name, folder, camera, lens, keyword or year (see [Searching](#searching)). It gets narrower with the window.
   - **Size** sets how big the thumbnails are. **Ctrl + mouse wheel** over the grid does the same. In a narrow window the slider is hidden, and Ctrl + wheel still works.
   - **ⓘ** (or **I**) shows the selected photo's details beside the grid: date, camera, lens, exposure and more. With several photos selected it shows how many and their total size.
-  - **⚙ Settings**: editors, color, the update check and file types.
+  - **⚙ Settings**: editors, color, the viewer and grid backgrounds (black, neutral gray or white, each on its own), the update check and file types.
   - **?** has the guide, updates, the log and the version.
 - **Status bar** at the bottom: how many photos there are, and while thumbnails are being made, how far along that is.
 
@@ -46,11 +46,18 @@ SnapShack remembers the window size and position, the folder, thumbnail size, so
 
 The first time you open a folder, SnapShack makes a thumbnail of every photo in it. The ones on screen come first. After that the folder opens instantly, and only photos that are new or have changed get a new thumbnail.
 
+**Right-click** for a menu of what you can do:
+
+- **On a photo** (or several): View, Slideshow from here and your editors first, then Compare and Show in Explorer, Rating, Label and Rotate, copying, Export and Print, and at the bottom Rename, Move to, Copy to and Delete. With several selected, the top line says how many. In the viewer the menu also has Fit / 100%, Fullscreen and Info.
+- **On a folder tile:** Open, Show in Explorer, Add to Favorites and Copy path.
+- **On empty space between the thumbnails:** Refresh, Select all, Sort by, and the open folder's Show in Explorer, Favorites and Copy folder path.
+- **On a folder in the tree:** Favorites, Show in Explorer and Copy path.
+
 Your mouse's **back** and **forward** buttons (or **Alt+←** and **Alt+→**) go back to the folders you were in before and forward again, like in Explorer. In the viewer, the back button returns to the grid (like Esc), and forward then opens the viewer again on the same photo. Compare and the map work the same way: back closes them, forward opens them again.
 
 Badges on a thumbnail tell you what it is:
 
-- **RAW**, **PSD**, **HEIC**, **WEBP**, **AVIF**, **GIF**, **ICO**: the file type.
+- **RAW**, **PSD**, **HEIC**, **WEBP**, **AVIF**, **GIF**, **ICO**, **3D**: the file type.
 - **ON1**: the photo has an ON1 edit file (`.on1`) next to it, so you've edited it in ON1 Photo RAW.
 
 Some tiles say why there's no picture:
@@ -78,7 +85,7 @@ While you [search](#searching), the folder tiles show only the folders whose nam
 
 ### Showing only some types
 
-**View ▾ → Types** has a tick for each kind of file: RAW, JPEG, PNG, TIFF, HEIC, PSD / PSB, WebP, AVIF, BMP, GIF, Icons and Videos. Untick the ones you don't want to see. **Hide JPEGs that have a RAW** keeps the RAW and hides the JPEG when your camera saved both (IMG_0001.NEF next to IMG_0001.JPG). **Show all types** turns the filter off.
+**View ▾ → Types** has a tick for each kind of file: RAW, JPEG, PNG, TIFF, HEIC, PSD / PSB, WebP, AVIF, BMP, GIF, Icons, Videos and 3D. Untick the ones you don't want to see. **Hide JPEGs that have a RAW** keeps the RAW and hides the JPEG when your camera saved both (IMG_0001.NEF next to IMG_0001.JPG). **Show all types** turns the filter off.
 
 While a filter is on, the **View** button turns blue, the menu says **Types (filtered)** and the status bar says how many photos it's hiding. SnapShack remembers it for next time.
 
@@ -155,6 +162,16 @@ Open a video like a photo. It shows a still frame with a big **▶**; nothing pl
 **Copying:** in the viewer, **Ctrl+C** (or right-click → **Copy frame**) copies the frame you're looking at, paused or playing, as a picture at the video's own size (up to your screen's size), like a screenshot without the framing. Right-click → **Copy video file** copies the clip itself. In the grid, **Ctrl+C** copies the video file, to paste into Explorer or attach to an email.
 
 Rotating (**Ctrl+R** / **Ctrl+L**), ratings, rename, move, delete, drag and drop and **Open in…** work for videos as for photos. Videos aren't exported or compared, and the slideshow and screen saver show only photos. Colors in a video aren't matched to your monitor's profile.
+
+## 3D models
+
+SnapShack shows 3D printing and 3D model files with a **3D** badge:
+
+- **3MF** files from Bambu Studio, PrusaSlicer and other slicers show the picture the slicer saved inside them, in your filament colors. Bambu's picture is small (about 300 pixels), so the model looks small in the viewer.
+- **STL**, **OBJ**, **PLY** and **glTF/GLB** files have no picture inside, so SnapShack draws the model in light grey, or in the file's own colors if it has any. A 3MF saved without a picture is drawn the same way, in its filament colors, including painted areas.
+- **Zoom in past 100%** (Ctrl + wheel) and SnapShack draws the model again from its mesh, sharp, from the same direction as the picture. A big model takes a few seconds; the top bar says *Drawing the model sharper…* meanwhile.
+
+A Bambu project with several plates shows a strip of small plate pictures at the bottom of the viewer, and **Plate 1 of 4** at the top. Flip the way you always do (**→**, the mouse wheel or **›**) to go through the plates; after the last plate you go on to the next file. Going back (**←**) into a project starts on its last plate. Click a picture in the strip to jump to that plate. **Export**, **Print** and **Copy image** use the plate you're looking at (an exported plate gets "plate 3" in its file name); from the grid, and for the thumbnail, it's plate 1. A plate saved without a picture is drawn. If dark filament is hard to see, pick **Neutral gray** under **⚙ Settings → Viewer background**.
 
 ## Comparing photos
 
