@@ -297,8 +297,8 @@ These use Windows' own file copying, so you get Explorer's progress window for b
 **Export…** in the toolbar (or right-click, or **Ctrl+Shift+E**) saves copies of the selected photos, for email, the web, a print lab or another program. The originals aren't touched.
 
 - **Format**: JPEG (with a quality setting; 90 shows no visible loss), TIFF (8 or 16-bit, LZW or no compression), PNG, WebP, AVIF or JPEG XL.
-- **Size**: the original size, or a number of pixels on the long edge, short edge, width or height, a box the photo fits inside, or a percentage. **Don't enlarge smaller photos** leaves small photos at their own size.
-- **Sharpen**: a little sharpening after making photos smaller, so they stay crisp. **Light** suits the screen.
+- **Size**: the original size, or a number of pixels on the long edge, short edge, width or height, a box the photo fits inside, or a percentage. **Don't enlarge smaller photos** leaves small photos at their own size. Resizing uses Lanczos, a high-quality method that keeps edges clean. Untick the box (or use a percentage over 100) to make photos bigger: enlarging spreads the existing detail over more pixels, so the result is softer (Sharpen offsets some of that) but has no new detail. Up to about 150–200% usually still prints well.
+- **Sharpen**: a little sharpening after resizing, so photos stay crisp (a bit stronger after enlarging, to offset the softness). **Light** suits the screen.
 - **Resolution**: the ppi written in the file. It doesn't change the pixels; it only tells print and layout programs how big to print.
 - **Color**: **Convert to sRGB** is right almost everywhere. **Keep the photo's profile** keeps Adobe RGB or another wide profile, for printing or further editing.
 - **Metadata**: keep the camera details, date, copyright and keywords, or leave them all out. **Remove location** takes out GPS positions.

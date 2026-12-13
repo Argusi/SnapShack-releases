@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.12.1] - 2026-12-12
+
+- Export sharpens photos it makes bigger, not only ones it makes smaller: a little stronger as the enlargement grows, while leaving film grain and noise alone. The guide now explains how Export resizes (Lanczos) and what enlarging can and can't do.
+
 ## [0.12.0] - 2026-12-11
 
 - Shows 3D models: 3MF files from Bambu Studio and other slicers show the plate picture saved inside them, and STL, OBJ, PLY and glTF/GLB models are drawn in grey or their own colours. They get a 3D badge and a tick in View ▾ → Types, and open in the viewer, Export and Print like a photo. A project with several plates flips through its plates like photos (→, the wheel, ‹ ›) before going on to the next file, with a strip of plate pictures to click. Export, Print and Copy image use the plate on screen. Zooming in past 100% draws the model sharp from its mesh. Drawn 3MF projects use their filament colors, painted areas included, and show one plate at a time.
