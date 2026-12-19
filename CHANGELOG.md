@@ -2,6 +2,15 @@
 
 ## [Unreleased]
 
+## [0.13.0] - 2026-12-19
+
+- **Calendar** (**D**, or View ▾ → Calendar): your photos by the date they were taken. Years with a bar per month, a year's months, a month page with a picture on each day; click a day, month or year to see those photos in the grid, and Esc to come back. **On this day** (**Shift+D**) shows what you took on today's date in earlier years. With Include subfolders on, it covers your whole collection.
+- **Stacks** (View ▾ → Stack versions, on to start with): a RAW, its JPEG and your edits with the same name (ON1's PNG, Lightroom's "-Edit" files) show as one tile with a ⧉ badge. The viewer has a strip to switch versions (**[** and **]**). Delete, move, copy, rename and ratings keep the versions together. This replaces "Hide JPEGs that have a RAW".
+- **Histogram** (**H**) and a blinking **clipping warning** (**J**) in the viewer, for blown highlights and blocked shadows.
+- **Sharpness** (**P**): paints the sharpest edges green, to show where focus landed.
+- **Loupe**: hold **L** in the viewer to see the part under the mouse at 100% in a round magnifier.
+- Huge folders stay responsive: opening a top folder with Include subfolders on (100,000 photos and more) no longer freezes the window while the Calendar, Map or a search reads the photos' details, and picking another folder stops reading the old one.
+
 ## [0.12.1] - 2026-12-12
 
 - Export sharpens photos it makes bigger, not only ones it makes smaller: a little stronger as the enlargement grows, while leaving film grain and noise alone. The guide now explains how Export resizes (Lanczos) and what enlarging can and can't do.

@@ -28,6 +28,8 @@
     - **Show hidden folders** lists folders marked hidden too (Windows' own system folders stay out).
     - **Types** chooses which kinds of files to show (see [Showing only some types](#showing-only-some-types)).
     - **Rating** and **Label** show only some photos, say ★★★ or more, or only Red (see [Ratings and labels](#ratings-and-labels)).
+    - **Stack versions** shows a RAW, its JPEG and your edits of it as one tile (see [Stacks](#stacks)).
+    - **Calendar** (**D**) shows the photos by the date they were taken, and **On this day** (**Shift+D**) what you took on today's date in earlier years (see [Calendar](#calendar)).
     - **Map** (**M**) shows the photos on a map (see [Map](#map)).
     - **Slideshow** (**S**) shows them full screen, one after another (see [Slideshow](#slideshow)).
     - **Always on top** keeps SnapShack in front of other windows.
@@ -85,9 +87,19 @@ While you [search](#searching), the folder tiles show only the folders whose nam
 
 ### Showing only some types
 
-**View ▾ → Types** has a tick for each kind of file: RAW, JPEG, PNG, TIFF, HEIC, PSD / PSB, WebP, AVIF, BMP, GIF, Icons, Videos and 3D. Untick the ones you don't want to see. **Hide JPEGs that have a RAW** keeps the RAW and hides the JPEG when your camera saved both (IMG_0001.NEF next to IMG_0001.JPG). **Show all types** turns the filter off.
+**View ▾ → Types** has a tick for each kind of file: RAW, JPEG, PNG, TIFF, HEIC, PSD / PSB, WebP, AVIF, BMP, GIF, Icons, Videos and 3D. Untick the ones you don't want to see. A RAW and its JPEG show as one tile with **Stack versions** on (see [Stacks](#stacks)). **Show all types** turns the filter off.
 
 While a filter is on, the **View** button turns blue, the menu says **Types (filtered)** and the status bar says how many photos it's hiding. SnapShack remembers it for next time.
+
+### Stacks
+
+When you shoot RAW + JPEG, or save edits next to the original, the same picture turns up several times. With **View ▾ → Stack versions** on (it is to start with), photos in one folder with the same name show as one tile: DSC_6148.NEF, DSC_6148.JPG, the DSC_6148.png ON1 saved and Lightroom's DSC_6148-Edit.tif. The tile shows your finished version (the newest one that isn't the RAW) and a **⧉ 3** badge with how many versions there are. Nothing else is guessed: files with different names never stack, and videos and 3D models never do.
+
+- In the viewer, a strip at the bottom shows the versions; click one, or press **[** and **]**, to see it.
+- **Delete, move, copy, drag, rename and ratings** act on the whole stack, so the versions stay together (a rename keeps the "-Edit" part).
+- **Export, Print, Copy image, Open in and Compare** use the version on screen.
+
+Turn **Stack versions** off to see every file on its own tile.
 
 ## Ratings and labels
 
@@ -139,6 +151,15 @@ Double-click a photo, or select it and press **Enter**.
 - **Info:** **I** or the **ⓘ** button opens a panel beside the photo: when it was taken, its size, the camera and lens, shutter speed, aperture, ISO and the rest, plus GPS position, artist and copyright when the camera saved them. It stays open as you flip until you close it. It's the same switch as the grid's ⓘ: on in one is on in both.
 - **Open in, Export, Print:** the buttons next to **← Grid** work as in the grid's toolbar, for the photo you're looking at (Export and Print hide for a video). Right-click has these and the rest of the grid's menu.
 - **Back to the grid:** **Esc**, **← Grid** or your mouse's back button. The photo you were looking at is selected.
+
+### Checking exposure and focus
+
+- **Histogram:** **H** shows the photo's red, green, blue and brightness curves in the bottom-left corner, with the share of blown highlights and blocked shadows.
+- **Clipping warning:** **J** makes blown highlights blink red and pure black blink blue, so you can see what's lost.
+- **Sharpness:** **P** paints the sharpest edges in the photo green: a quick way to see where focus landed, or whether anything is sharp at all. It's measured on the picture itself, so it works with any camera and with focus-and-recompose.
+- **Loupe:** hold **L** to see the part under the mouse pointer at 100% (or twice the zoom, when you're already zoomed in) in a round magnifier. Move the mouse to look around; let go of L to put it away.
+
+All of these stay on as you flip, until you press the key again. Right-click has them too.
 
 When you zoom in past the picture the viewer loaded, it loads the full resolution in the background. "Loading full resolution…" shows in the top bar, and the picture sharpens in place when it's ready.
 
@@ -215,6 +236,20 @@ Press **M** (or **View ▾ → Map**) to see the photos in the grid on a map: ev
 - The bar at the top says how many of the photos have a location. Photos without one (most older cameras, film scans) aren't on the map.
 
 The map needs an internet connection: the map pictures come from **OpenStreetMap** (© OpenStreetMap contributors). Like any web map, OpenStreetMap's servers see which parts of the map are being looked at. Your photos, their names and their exact positions stay on your PC.
+
+## Calendar
+
+Press **D** (or **View ▾ → Calendar**) to see the photos in the grid by the date they were taken. With **Include subfolders** on your top photo folder, that's your whole collection.
+
+- **Years:** each year with how many photos, and a bar for each month: the taller, the more you took that month. Click a year.
+- **A year:** its months, each with a sample photo and a count. Click a month.
+- **A month:** a calendar page with a picture on each day you took photos. Click a day to see that day's photos in the grid.
+- **Show all** at the top of each page puts that whole year or month in the grid.
+- **Esc** goes back: from the grid to the Calendar where you were, and up a level at a time. **D** closes it.
+
+**On this day** (**Shift+D**, or the button at the top right) shows what you took on today's date in earlier years, a strip of photos for each year. Click one to see them all.
+
+The first time, SnapShack reads the dates from the photos while you watch the Calendar fill in ("Reading dates…"); after that it's quick. Photos without a capture date, like most film scans, go by the file's date; the note at the top says how many.
 
 ## RAW files
 
@@ -355,6 +390,7 @@ SnapShack shows photos in your monitor's color profile, the one set in Windows' 
 | Ctrl+E | Open in the first editor |
 | Ctrl+C | Copy image (a video, or several items: copy the files) |
 | C | Compare the 2-4 selected photos |
+| D / Shift+D | Calendar / On this day |
 | M | Map of the photos with a location |
 | S | Slideshow from the selected photo |
 | 1 – 5 / 0 | Stars / no rating |
@@ -387,6 +423,10 @@ SnapShack shows photos in your monitor's color profile, the one set in Windows' 
 | 6 7 8 9 | Red, Yellow, Green, Blue label (again: off) |
 | F or F11 | Fullscreen |
 | I | Photo info |
+| H / J | Histogram / clipping warning |
+| P | Sharpness (where focus landed) |
+| L (hold) | Loupe at 100% under the pointer |
+| [ / ] | Previous / next version in a stack |
 | Ctrl+R / Ctrl+L | Rotate right / left |
 | Ctrl+Shift+E | Export… |
 | Ctrl+P | Print… |
