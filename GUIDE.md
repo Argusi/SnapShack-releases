@@ -241,6 +241,8 @@ The map needs an internet connection: the map pictures come from **OpenStreetMap
 
 Press **D** (or **View ▾ → Calendar**) to see the photos in the grid by the date they were taken. With **Include subfolders** on your top photo folder, that's your whole collection.
 
+![The Calendar showing the months of 2014, each with a sample photo and how many photos were taken](docs/calendar.png)
+
 - **Years:** each year with how many photos, and a bar for each month: the taller, the more you took that month. Click a year.
 - **A year:** its months, each with a sample photo and a count. Click a month.
 - **A month:** a calendar page with a picture on each day you took photos. Click a day to see that day's photos in the grid.
@@ -344,6 +346,8 @@ RAW files export as you see them in the viewer: the camera's full-size preview, 
 ## Printing
 
 **Print…** in the toolbar (or right-click, or **Ctrl+P**) lays the selected photos out on pages and prints them. In the viewer it prints the photo you're looking at. Videos are left out.
+
+![The Print window: four photos in cells on a landscape Letter page, the photo strip on the left and the printer, paper and margins on the right](docs/print.png)
 
 The window shows the page at your printer's real paper size. The dashed line is as far as the printer can reach; a photo crossing it gets an amber outline, and Print warns you before its edge is cut off.
 
