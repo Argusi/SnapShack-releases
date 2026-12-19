@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.13.2] - 2026-12-19
+
+- The README is now an illustrated tour of everything SnapShack does, with new screenshots of Print, the Calendar and the Keyboard shortcuts window (also in the guide). No change to how the app works.
+
 ## [0.13.1] - 2026-12-19
 
 - **Keyboard shortcuts** window: press **?** (or **? → Keyboard shortcuts**) to see every key, opened at the ones for the screen you're on (grid, viewer, video, Compare, Calendar, map), with a box to find a key or what it does. The guide's list now covers Compare, the slideshow, the Calendar and the map too.
