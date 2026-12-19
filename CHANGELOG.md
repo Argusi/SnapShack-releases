@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+## [0.13.1] - 2026-12-19
+
+- **Keyboard shortcuts** window: press **?** (or **? → Keyboard shortcuts**) to see every key, opened at the ones for the screen you're on (grid, viewer, video, Compare, Calendar, map), with a box to find a key or what it does. The guide's list now covers Compare, the slideshow, the Calendar and the map too.
+
 ## [0.13.0] - 2026-12-19
 
 - **Calendar** (**D**, or View ▾ → Calendar): your photos by the date they were taken. Years with a bar per month, a year's months, a month page with a picture on each day; click a day, month or year to see those photos in the grid, and Esc to come back. **On this day** (**Shift+D**) shows what you took on today's date in earlier years. With Include subfolders on, it covers your whole collection.

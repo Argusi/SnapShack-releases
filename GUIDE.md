@@ -384,6 +384,14 @@ SnapShack shows photos in your monitor's color profile, the one set in Windows' 
 
 ## Keyboard shortcuts
 
+These tables are also in SnapShack: press **?** (or **? → Keyboard shortcuts**) for a window that opens at the keys for the screen you're on, with a box to find a key.
+
+| Anywhere | |
+|---|---|
+| ? | This list of keyboard shortcuts |
+| F1 | How to use SnapShack (this guide) |
+| F or F11 | Fullscreen |
+
 | In the grid | |
 |---|---|
 | Enter or double-click | View the photo, or open the folder tile |
@@ -445,6 +453,37 @@ SnapShack shows photos in your monitor's color profile, the one set in Windows' 
 | Ctrl + mouse wheel, Shift+< / Shift+> | Slower / faster (0.25× – 4×) |
 | M | Mute |
 | ↑ / ↓ | Volume |
+
+| In Compare | |
+|---|---|
+| Mouse wheel / drag | Zoom / move (all of them while Linked is on) |
+| L | Linked on / off |
+| Z / Ctrl+0 | 100% / fit |
+| ← → or a click | Pick a photo |
+| 1 – 5 / 0, 6 7 8 9 | Rate / label the picked photo |
+| Enter | Open the picked photo in the viewer |
+| Esc | Back to the grid |
+
+| In the slideshow | |
+|---|---|
+| Space | Pause / play |
+| ← → or a click | Previous / next photo |
+| ↑ / ↓ | Each photo stays longer / shorter |
+| I | Name and date on / off |
+| 1 – 5 / 0, 6 7 8 9 | Rate / label the photo on screen |
+| Esc | End the slideshow |
+
+| In the Calendar | |
+|---|---|
+| Esc or Backspace | Up a level (on the years: back to the grid) |
+| Shift+D | On this day |
+| D | Close the Calendar |
+| Esc in the grid after a click | Back to the Calendar where you were |
+
+| On the map | |
+|---|---|
+| Mouse wheel or + / − | Zoom in / out |
+| Esc | Back to the grid (from the viewer: back to the map) |
 
 | In the Print window | |
 |---|---|
